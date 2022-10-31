@@ -1,0 +1,4 @@
+* [Тестирование  вкладки "Личные события" в мобильном приложении для преподавателей](https://docs.google.com/spreadsheets/d/10uJafXMJCXicmCkneiOS1aL_ijfb9Ohx/edit?usp=share_link&ouid=107793999805636295096&rtpof=true&sd=true)
+* [Тестирование вкладки "Видеопрактика" в портале преподавателей](https://docs.google.com/spreadsheets/d/1qlsocTcRO47R_3us_4VMPAa5ZfUePYFD/edit?usp=share_link&ouid=107793999805636295096&rtpof=true&sd=true)
+* [Тестирование вкладки "Личные события" на портале для преподавателей](https://docs.google.com/spreadsheets/d/1MS96RBCFvk5aB4p7YTSDGgILdg_PWD8H/edit?usp=share_link&ouid=107793999805636295096&rtpof=true&sd=true)
+* [Тестирование API вкладки"Личные события" на портале преподавателя](https://docs.google.com/spreadsheets/d/1FbuBeEGvecgK1AZO5fyq6pM-PlUKZN6w/edit?usp=share_link&ouid=107793999805636295096&rtpof=true&sd=true)
